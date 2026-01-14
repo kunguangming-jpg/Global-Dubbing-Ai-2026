@@ -1,0 +1,8 @@
+{
+  "name": "Global Dubbing & Transcription Ai",
+  "description": "A high-performance video transcription and multilingual text-to-speech platform leveraging Gemini 3 Flash and Gemini 2.5 TTS for seamless global content localization.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
